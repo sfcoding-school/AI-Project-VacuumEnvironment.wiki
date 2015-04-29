@@ -1,1 +1,1 @@
-Welcome to the AI-Project-VacuumEnvironment wiki!
+Welcome to the AIVacuum wiki!
