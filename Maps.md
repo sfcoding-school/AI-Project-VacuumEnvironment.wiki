@@ -31,3 +31,8 @@ The other way is to use the method 'add_thing', that takes two parameters, as fi
 ```python
 self.add_thing(Wall(), (5, 5))
 ```
+
+**RandomMap**
+If you use RandomMap as current map, you can also save it by clicking on the map.
+Then it will create a map in the "SavedMap" folder.
+If you want to use immediatly the map you have to click the reset button and then you will find it in the spinner maps
